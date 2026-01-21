@@ -1,0 +1,5 @@
+salutation = input("mr./ms.")
+seatnumber = input("your seat number?")
+name = input("What's your name?")
+state = input("what is your state?")
+print("Welcome to IIT Delhi."+ salutation + seatnumber + name + state)
